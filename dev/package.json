@@ -1,0 +1,10 @@
+{
+  "name": "technilton-css",
+  "private": true,
+  "scripts": {
+    "css": "tailwindcss -c tailwind.config.js -i input.css -o ../styles.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background-color: #05070B; color: #F3F4F6; }
+  :focus-visible { outline: 2px solid #00D4FF; outline-offset: 3px; border-radius: 6px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}
+@layer components {
+  .font-mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .glass-panel { background: rgba(11, 15, 23, 0.75); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.08); }
+  .glow-blue { box-shadow: 0 0 40px -10px rgba(0, 102, 255, 0.35); }
+  .glow-cyan { box-shadow: 0 0 40px -10px rgba(0, 212, 255, 0.35); }
+  .text-gradient { background: linear-gradient(135deg, #00D4FF 0%, #0066FF 50%, #7C3AED 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .bg-grid { background-size: 40px 40px; background-image: linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px); }
+  .field { width: 100%; min-height: 3rem; padding: 0.75rem 1rem; border-radius: 0.75rem; background: #05070B; border: 1px solid rgba(255,255,255,0.12); color: #F3F4F6; }
+  .field:focus { outline: none; border-color: #00D4FF; box-shadow: 0 0 0 3px rgba(0,212,255,0.2); }
+  .field[aria-invalid="true"] { border-color: #f87171; }
+  .err { color: #f87171; font-size: 0.85rem; margin-top: 0.35rem; }
+  .err:empty { display: none; }
+}

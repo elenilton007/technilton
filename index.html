@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNilton | Soluções Tecnológicas & Automação Industrial</title>
+    <meta name="description" content="Desenvolvimento de sistemas, automação de processos com Python, análise de dados com SQL e Power BI, suporte de TI e automação industrial com CLPs Siemens e Schneider. Simões Filho, Bahia.">
+    <meta name="author" content="Elenilton Santos da Silveira">
+    <meta name="theme-color" content="#05070B">
+    <link rel="canonical" href="https://elenilton007.github.io/technilton/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="TechNilton">
+    <meta property="og:title" content="TechNilton | Transformando tecnologia em resultados reais">
+    <meta property="og:description" content="Sistemas, automação, dados, suporte de TI e automação industrial para empresas que desejam evoluir.">
+    <meta property="og:url" content="https://elenilton007.github.io/technilton/">
+    <meta property="og:image" content="https://elenilton007.github.io/technilton/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "TechNilton",
+      "url": "https://elenilton007.github.io/technilton/",
+      "description": "Desenvolvimento de sistemas, automação de processos, análise de dados, suporte de TI e automação industrial.",
+      "founder": { "@type": "Person", "name": "Elenilton Santos da Silveira" },
+      "telephone": "+55-71-98873-0666",
+      "address": { "@type": "PostalAddress", "addressLocality": "Simões Filho", "addressRegion": "BA", "addressCountry": "BR" },
+      "areaServed": "BR",
+      "sameAs": [
+        "https://github.com/elenilton007",
+        "https://www.linkedin.com/in/elenilton-santos-da-silveira-450952285"
+      ]
+    }
+    </script>
+</head>
+<body class="bg-darkBg text-slate-100 min-h-screen bg-grid selection:bg-electricBlue selection:text-white">
+
+    <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-3 focus:rounded-xl focus:bg-electricBlue focus:text-white">Pular para o conteúdo</a>
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-panel border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group" aria-label="TechNilton, voltar ao início">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-electricBlue to-cyberCyan flex items-center justify-center font-mono font-bold text-lg text-white glow-blue group-hover:scale-105 transition-transform" aria-hidden="true">
+                    TN
+                </div>
+                <div>
+                    <span class="text-xl font-extrabold tracking-tight text-white">TECH<span class="text-gradient">NILTON</span></span>
+                    <span class="block text-[10px] text-slate-400 font-mono tracking-wider">ELENILTON S. SILVEIRA</span>
+                </div>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300" aria-label="Principal">
+                <a href="#servicos" class="hover:text-cyberCyan transition-colors">Serviços</a>
+                <a href="#desafios" class="hover:text-cyberCyan transition-colors">Diagnóstico</a>
+                <a href="#portfolio" class="hover:text-cyberCyan transition-colors">Portfólio</a>
+                <a href="#sobre" class="hover:text-cyberCyan transition-colors">Sobre</a>
+                <a href="#arquitetura" class="hover:text-cyberCyan transition-colors">Stack & Arquitetura</a>
+                <a href="#faq" class="hover:text-cyberCyan transition-colors">Dúvidas</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="#contato" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-electricBlue to-cyberCyan text-white font-semibold text-sm shadow-lg shadow-electricBlue/25 hover:opacity-95 transition-all transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                    <span>Solicitar orçamento</span>
+                </a>
+                <button id="menuBtn" type="button" class="lg:hidden w-11 h-11 rounded-xl border border-white/10 flex items-center justify-center text-white" aria-expanded="false" aria-controls="menuMobile" aria-label="Abrir menu">
+                    <i class="fa-solid fa-bars text-lg" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+        <nav id="menuMobile" class="hidden lg:hidden border-t border-white/10 px-6 pb-5" aria-label="Menu do celular">
+            <ul class="flex flex-col text-base text-slate-200">
+                <li><a href="#servicos" class="block py-3">Serviços</a></li>
+                <li><a href="#desafios" class="block py-3">Diagnóstico</a></li>
+                <li><a href="#portfolio" class="block py-3">Portfólio</a></li>
+                <li><a href="#sobre" class="block py-3">Sobre</a></li>
+                <li><a href="#arquitetura" class="block py-3">Stack & Arquitetura</a></li>
+                <li><a href="#faq" class="block py-3">Dúvidas</a></li>
+                <li class="pt-2"><a href="#contato" class="block text-center px-5 py-3 rounded-xl bg-gradient-to-r from-electricBlue to-cyberCyan text-white font-semibold">Solicitar orçamento</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-40 pointer-events-none" aria-hidden="true">
+            <canvas id="heroCanvas" class="w-full h-full"></canvas>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel border border-cyan-500/30 text-cyan-400 text-xs font-mono mb-8">
+                <i class="fa-solid fa-microchip" aria-hidden="true"></i>
+                <span>ESPECIALISTA EM TI, SISTEMAS & AUTOMAÇÃO INDUSTRIAL</span>
+            </div>
+
+            <h1 class="text-4xl md:text-7xl font-extrabold tracking-tight max-w-5xl mx-auto leading-tight mb-8">
+                TRANSFORMANDO TECNOLOGIA EM <span class="text-gradient">RESULTADOS REAIS.</span>
+            </h1>
+
+            <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-12 font-light leading-relaxed">
+                Desenvolvimento de sistemas, automação inteligente, análise de dados e soluções tecnológicas para empresas que desejam evoluir.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#contato" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-electricBlue to-cyberCyan text-white font-bold shadow-xl shadow-electricBlue/30 hover:scale-105 transition-transform flex items-center justify-center gap-3">
+                    <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                    <span>SOLICITAR UM ORÇAMENTO</span>
+                </a>
+                <a href="#servicos" class="w-full sm:w-auto px-8 py-4 rounded-xl glass-panel text-white font-semibold hover:bg-white/5 transition-colors flex items-center justify-center gap-3">
+                    <span>CONHECER MINHAS SOLUÇÕES</span>
+                    <i class="fa-solid fa-arrow-down text-sm text-cyberCyan" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <ul class="mt-14 flex flex-wrap justify-center gap-2 font-mono text-xs text-slate-300" aria-label="Tecnologias de trabalho">
+                <li class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">Python</li>
+                <li class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">Flask</li>
+                <li class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">SQL</li>
+                <li class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">Power BI</li>
+                <li class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">APIs REST</li>
+                <li class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">CLP Siemens & Schneider</li>
+                <li class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">Ladder & IHM</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-24 bg-cardBg/40 border-y border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-mono text-cyan-400 mb-2 block">SOLUÇÕES</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">Cinco frentes de trabalho, um só responsável</h2>
+                <p class="text-slate-300">Do sistema web ao CLP no chão de fábrica. Veja o que está incluído em cada área e o que a sua empresa ganha.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <article class="glass-panel rounded-2xl p-7 border border-white/10 flex flex-col hover:border-cyberCyan/40 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-electricBlue/15 text-cyberCyan flex items-center justify-center mb-5" aria-hidden="true"><i class="fa-solid fa-code text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Desenvolvimento de Sistemas</h3>
+                    <p class="text-slate-300 text-sm mb-5">Sistemas sob medida, aplicações web e sistemas internos em Python e Flask, com APIs para integrar o que você já usa.</p>
+                    <ul class="text-sm text-slate-300 space-y-1.5 mb-5">
+                        <li>Sistemas personalizados e internos</li>
+                        <li>Aplicações web</li>
+                        <li>Criação e integração de APIs</li>
+                        <li>Automatização de processos empresariais</li>
+                    </ul>
+                    <p class="text-xs font-mono text-cyan-400 mb-2">BENEFÍCIOS</p>
+                    <ul class="text-sm text-slate-200 space-y-1.5 mb-7">
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Informação em um lugar só, com histórico</li>
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Menos erro e menos retrabalho</li>
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Código-fonte e documentação entregues</li>
+                    </ul>
+                    <a href="#contato" data-service="Desenvolvimento de sistemas" class="mt-auto w-full py-3 rounded-xl bg-gradient-to-r from-electricBlue to-cyberCyan text-white font-semibold text-sm text-center">Solicitar orçamento</a>
+                </article>
+
+                <article class="glass-panel rounded-2xl p-7 border border-white/10 flex flex-col hover:border-cyberCyan/40 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-electricBlue/15 text-cyberCyan flex items-center justify-center mb-5" aria-hidden="true"><i class="fa-solid fa-gears text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Automação e Inteligência de Processos</h3>
+                    <p class="text-slate-300 text-sm mb-5">Scripts em Python que fazem sozinhos o que hoje consome horas da equipe: planilhas, relatórios e troca de dados entre sistemas.</p>
+                    <ul class="text-sm text-slate-300 space-y-1.5 mb-5">
+                        <li>Automação de tarefas repetitivas</li>
+                        <li>Planilhas e relatórios automáticos</li>
+                        <li>Integração entre sistemas</li>
+                        <li>Otimização de processos operacionais</li>
+                    </ul>
+                    <p class="text-xs font-mono text-cyan-400 mb-2">BENEFÍCIOS</p>
+                    <ul class="text-sm text-slate-200 space-y-1.5 mb-7">
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Horas de trabalho manual liberadas</li>
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Resultado sempre no mesmo padrão</li>
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Registro de cada execução</li>
+                    </ul>
+                    <a href="#contato" data-service="Automação de processos" class="mt-auto w-full py-3 rounded-xl bg-gradient-to-r from-electricBlue to-cyberCyan text-white font-semibold text-sm text-center">Solicitar orçamento</a>
+                </article>
+
+                <article class="glass-panel rounded-2xl p-7 border border-white/10 flex flex-col hover:border-cyberCyan/40 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-electricBlue/15 text-cyberCyan flex items-center justify-center mb-5" aria-hidden="true"><i class="fa-solid fa-database text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Banco de Dados e Análise de Dados</h3>
+                    <p class="text-slate-300 text-sm mb-5">Bancos SQL bem estruturados, consultas de negócio e painéis em Power BI para decidir com número na mão.</p>
+                    <ul class="text-sm text-slate-300 space-y-1.5 mb-5">
+                        <li>Estruturação de bancos de dados SQL</li>
+                        <li>Consultas e manipulação de dados</li>
+                        <li>Dashboards e indicadores com Power BI</li>
+                        <li>Relatórios gerenciais</li>
+                    </ul>
+                    <p class="text-xs font-mono text-cyan-400 mb-2">BENEFÍCIOS</p>
+                    <ul class="text-sm text-slate-200 space-y-1.5 mb-7">
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Uma versão só da informação</li>
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Indicadores sempre atualizados</li>
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Decisão baseada em dado</li>
+                    </ul>
+                    <a href="#contato" data-service="Banco de dados e análise de dados" class="mt-auto w-full py-3 rounded-xl bg-gradient-to-r from-electricBlue to-cyberCyan text-white font-semibold text-sm text-center">Solicitar orçamento</a>
+                </article>
+
+                <article class="glass-panel rounded-2xl p-7 border border-white/10 flex flex-col hover:border-cyberCyan/40 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-electricBlue/15 text-cyberCyan flex items-center justify-center mb-5" aria-hidden="true"><i class="fa-solid fa-headset text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Tecnologia e Suporte de TI</h3>
+                    <p class="text-slate-300 text-sm mb-5">Suporte N1, diagnóstico, instalação e configuração, com o ambiente documentado para ninguém depender de memória.</p>
+                    <ul class="text-sm text-slate-300 space-y-1.5 mb-5">
+                        <li>Suporte técnico e diagnóstico de problemas</li>
+                        <li>Configuração e manutenção de sistemas</li>
+                        <li>Instalação e configuração de softwares</li>
+                        <li>Documentação de ambientes tecnológicos</li>
+                    </ul>
+                    <p class="text-xs font-mono text-cyan-400 mb-2">BENEFÍCIOS</p>
+                    <ul class="text-sm text-slate-200 space-y-1.5 mb-7">
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Menos tempo de equipamento parado</li>
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Histórico de cada atendimento</li>
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Ambiente que não depende de uma pessoa só</li>
+                    </ul>
+                    <a href="#contato" data-service="Tecnologia e suporte de TI" class="mt-auto w-full py-3 rounded-xl bg-gradient-to-r from-electricBlue to-cyberCyan text-white font-semibold text-sm text-center">Solicitar orçamento</a>
+                </article>
+
+                <article class="glass-panel rounded-2xl p-7 border border-white/10 flex flex-col hover:border-cyberCyan/40 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-electricBlue/15 text-cyberCyan flex items-center justify-center mb-5" aria-hidden="true"><i class="fa-solid fa-industry text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Automação Industrial</h3>
+                    <p class="text-slate-300 text-sm mb-5">Lógica Ladder para CLPs Siemens e Schneider, integração com IHM e monitoramento de processos industriais.</p>
+                    <ul class="text-sm text-slate-300 space-y-1.5 mb-5">
+                        <li>Programação e lógica Ladder</li>
+                        <li>Lógicas de controle e integração CLP–IHM</li>
+                        <li>Monitoramento de processos industriais</li>
+                        <li>Apoio técnico em projetos de automação</li>
+                    </ul>
+                    <p class="text-xs font-mono text-cyan-400 mb-2">BENEFÍCIOS</p>
+                    <ul class="text-sm text-slate-200 space-y-1.5 mb-7">
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Lógica documentada para a manutenção</li>
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>Operação acompanhada pela IHM</li>
+                        <li><i class="fa-solid fa-check text-cyberCyan mr-2" aria-hidden="true"></i>CLP e software com o mesmo profissional</li>
+                    </ul>
+                    <a href="#contato" data-service="Automação industrial" class="mt-auto w-full py-3 rounded-xl bg-gradient-to-r from-electricBlue to-cyberCyan text-white font-semibold text-sm text-center">Solicitar orçamento</a>
+                </article>
+
+                <article class="rounded-2xl p-7 border border-dashed border-white/15 flex flex-col justify-center">
+                    <h3 class="text-xl font-bold text-white mb-2">Não sabe qual área escolher?</h3>
+                    <p class="text-slate-300 text-sm mb-6">Descreva o problema com as suas palavras. Eu indico o caminho certo antes de qualquer proposta.</p>
+                    <a href="#desafios" class="inline-flex items-center gap-2 text-cyan-400 hover:underline text-sm font-semibold">Fazer o diagnóstico rápido</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Desafios / Diagnóstico -->
+    <section id="desafios" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl mb-12">
+                <span class="text-xs font-mono text-cyan-400 mb-2 block">DIAGNÓSTICO</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-5 leading-tight">QUAL DESAFIO TECNOLÓGICO SUA EMPRESA PRECISA RESOLVER?</h2>
+                <p class="text-slate-300">Tecnologia serve para economizar tempo, organizar informações, melhorar processos e trabalhar com mais eficiência. Escolha o que mais se parece com a sua situação.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="flex flex-col gap-3" role="radiogroup" aria-label="Escolha o desafio">
+                    <button type="button" class="challenge text-left px-5 py-4 rounded-xl border border-white/10 glass-panel hover:border-cyberCyan/40 transition-colors" role="radio" aria-checked="true" data-key="tempo">Perdemos tempo com tarefas repetitivas</button>
+                    <button type="button" class="challenge text-left px-5 py-4 rounded-xl border border-white/10 glass-panel hover:border-cyberCyan/40 transition-colors" role="radio" aria-checked="false" data-key="info">As informações estão espalhadas em planilhas</button>
+                    <button type="button" class="challenge text-left px-5 py-4 rounded-xl border border-white/10 glass-panel hover:border-cyberCyan/40 transition-colors" role="radio" aria-checked="false" data-key="sistema">Nenhum sistema pronto atende o nosso processo</button>
+                    <button type="button" class="challenge text-left px-5 py-4 rounded-xl border border-white/10 glass-panel hover:border-cyberCyan/40 transition-colors" role="radio" aria-checked="false" data-key="suporte">Computadores e programas vivem dando problema</button>
+                    <button type="button" class="challenge text-left px-5 py-4 rounded-xl border border-white/10 glass-panel hover:border-cyberCyan/40 transition-colors" role="radio" aria-checked="false" data-key="industria">Precisamos de lógica de CLP ou integração com IHM</button>
+                </div>
+                <div class="glass-panel glow-cyan rounded-2xl p-8 border border-cyberCyan/20 flex flex-col" aria-live="polite">
+                    <p id="chGain" class="font-mono text-sm text-cyan-400 mb-3"></p>
+                    <p id="chAnswer" class="text-lg text-slate-100 leading-relaxed mb-6"></p>
+                    <p class="text-sm text-slate-400 mb-8">Área: <span id="chArea" class="text-white"></span></p>
+                    <a id="chCta" href="#contato" class="mt-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-electricBlue to-cyberCyan text-white font-bold">Quero resolver isso</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfólio Real (GitHub) -->
+    <section id="portfolio" class="py-24 bg-cardBg/40 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                <div>
+                    <span class="text-xs font-mono text-cyan-400 mb-2 block">REPOSITÓRIOS OFICIAIS</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-white">Portfólio & Projetos Reais</h2>
+                    <p class="text-slate-300 mt-3 max-w-2xl">Todos os projetos estão publicados no GitHub: você pode abrir o código e conferir.</p>
+                </div>
+                <a href="https://github.com/elenilton007" target="_blank" rel="noopener noreferrer" class="mt-4 md:mt-0 inline-flex items-center gap-2 text-sm text-cyan-400 hover:underline">
+                    <i class="fa-brands fa-github text-lg" aria-hidden="true"></i>
+                    <span>Ver perfil completo no GitHub (@elenilton007)</span>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Projeto 1 -->
+                <div class="glass-panel rounded-2xl p-8 border border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="px-3 py-1 rounded-md bg-electricBlue/10 text-cyan-400 text-xs font-mono">DADOS & PYTHON</span>
+                            <i class="fa-brands fa-github text-2xl text-slate-400" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Pipeline de Dados de Investimentos</h3>
+                        <p class="text-slate-300 text-sm mb-3 leading-relaxed">Pipeline em Python que gera os dados de uma carteira de investimentos, carrega em banco SQLite, executa consultas SQL de negócio e gera relatório em Excel por cliente.</p>
+                        <p class="text-slate-500 text-xs mb-6">Projeto de estudo com dados simulados.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">Python</span>
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">pandas</span>
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">SQLite / SQL</span>
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">ETL</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/elenilton007/pipeline-dados-investimentos" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white/5 hover:bg-white/10 text-white font-medium text-sm transition-colors flex items-center justify-center gap-2 border border-white/10">
+                        <span>Acessar Repositório</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="glass-panel rounded-2xl p-8 border border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="px-3 py-1 rounded-md bg-electricBlue/10 text-cyan-400 text-xs font-mono">AUTOMAÇÃO INDUSTRIAL</span>
+                            <i class="fa-brands fa-github text-2xl text-slate-400" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Automação de Esteira Transportadora</h3>
+                        <p class="text-slate-300 text-sm mb-6 leading-relaxed">Simulação de automação industrial em Python reproduzindo a lógica de CLP, controle de atuadores, sensores de presença e interface supervisória HMI.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">Python</span>
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">CLP / HMI</span>
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">Automação</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/elenilton007/automacao-esteira-transportadora" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white/5 hover:bg-white/10 text-white font-medium text-sm transition-colors flex items-center justify-center gap-2 border border-white/10">
+                        <span>Acessar Repositório</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="glass-panel rounded-2xl p-8 border border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="px-3 py-1 rounded-md bg-electricBlue/10 text-cyan-400 text-xs font-mono">SISTEMAS FULL-STACK</span>
+                            <i class="fa-brands fa-github text-2xl text-slate-400" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Sistema de Gestão de Barbearia</h3>
+                        <p class="text-slate-300 text-sm mb-6 leading-relaxed">Aplicação web full-stack (Python, Flask, SQL) para gestão de clientes, atendimentos, comissões e relatórios financeiros — inspirado em 21 anos de experiência no setor.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">Python</span>
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">Flask</span>
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">SQL</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/elenilton007/gestao-barbearia" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white/5 hover:bg-white/10 text-white font-medium text-sm transition-colors flex items-center justify-center gap-2 border border-white/10">
+                        <span>Acessar Repositório</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <!-- Projeto 4 -->
+                <div class="glass-panel rounded-2xl p-8 border border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="px-3 py-1 rounded-md bg-electricBlue/10 text-cyan-400 text-xs font-mono">APIS & INTELIGÊNCIA ARTIFICIAL</span>
+                            <i class="fa-brands fa-github text-2xl text-slate-400" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Assistente de Atendimento com IA & JWT</h3>
+                        <p class="text-slate-300 text-sm mb-6 leading-relaxed">API REST integrada com autenticação JWT e inteligência artificial generativa (OpenAI) para atendimento automatizado, com persistência em banco de dados.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">Python / Flask</span>
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">JWT API</span>
+                            <span class="px-2.5 py-1 rounded bg-white/5 text-slate-300 text-xs font-mono">OpenAI</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/elenilton007/assistente-ia-atendimento" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white/5 hover:bg-white/10 text-white font-medium text-sm transition-colors flex items-center justify-center gap-2 border border-white/10">
+                        <span>Acessar Repositório</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <span class="text-xs font-mono text-cyan-400 mb-2 block">COMO FUNCIONA</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-12">Do primeiro contato à entrega</h2>
+            <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                <li class="glass-panel rounded-2xl p-6 border border-white/10"><span class="font-mono text-2xl font-bold text-gradient">1</span><h3 class="font-bold text-white mt-2 mb-1">Você conta o problema</h3><p class="text-sm text-slate-400">Pelo formulário ou WhatsApp, sem termo técnico.</p></li>
+                <li class="glass-panel rounded-2xl p-6 border border-white/10"><span class="font-mono text-2xl font-bold text-gradient">2</span><h3 class="font-bold text-white mt-2 mb-1">Diagnóstico</h3><p class="text-sm text-slate-400">Uma conversa para entender o processo atual.</p></li>
+                <li class="glass-panel rounded-2xl p-6 border border-white/10"><span class="font-mono text-2xl font-bold text-gradient">3</span><h3 class="font-bold text-white mt-2 mb-1">Proposta por escrito</h3><p class="text-sm text-slate-400">Escopo, prazo e valor claros antes de começar.</p></li>
+                <li class="glass-panel rounded-2xl p-6 border border-white/10"><span class="font-mono text-2xl font-bold text-gradient">4</span><h3 class="font-bold text-white mt-2 mb-1">Entregas parciais</h3><p class="text-sm text-slate-400">Você acompanha e testa à medida que fica pronto.</p></li>
+                <li class="glass-panel rounded-2xl p-6 border border-white/10"><span class="font-mono text-2xl font-bold text-gradient">5</span><h3 class="font-bold text-white mt-2 mb-1">Entrega e suporte</h3><p class="text-sm text-slate-400">Código, documentação e orientação de uso.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Sobre / Perfil Profissional -->
+    <section id="sobre" class="py-24 relative bg-cardBg/40 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <div>
+                    <span class="text-xs font-mono text-cyan-400 mb-2 block">PERFIL TÉCNICO & EXECUTIVO</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-6 text-white">Elenilton Santos da Silveira</h2>
+                    <p class="text-slate-300 mb-6 leading-relaxed">
+                        Profissional de TI em transição de carreira, unindo sólida vivência em gestão corporativa, liderança e visão estratégica à formação técnica em <strong>Desenvolvimento de Sistemas</strong> (Colégio Técnico Global) e <strong>Automação Industrial</strong> (Unicorp Faculdade), além de graduação em andamento como <strong>Tecnólogo em TI</strong> (UNIFEMM).
+                    </p>
+                    <p class="text-slate-300 mb-8 leading-relaxed">
+                        Foram mais de 20 anos à frente do meu próprio negócio. Por isso começo todo projeto pelo problema da empresa e só depois escolho a ferramenta.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-8 font-mono text-xs">
+                        <div class="glass-panel p-4 rounded-xl border border-white/5">
+                            <span class="text-cyan-400 block font-bold mb-1">FORMAÇÃO</span>
+                            <span class="text-slate-300">Tecnólogo em TI (em andamento) & Técnico em Sistemas/Automação</span>
+                        </div>
+                        <div class="glass-panel p-4 rounded-xl border border-white/5">
+                            <span class="text-cyan-400 block font-bold mb-1">LOCALIZAÇÃO</span>
+                            <span class="text-slate-300">Simões Filho, Bahia (Atendimento remoto)</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://github.com/elenilton007" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl glass-panel border border-white/10 hover:bg-white/5 text-white text-sm font-semibold"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+                        <a href="https://www.linkedin.com/in/elenilton-santos-da-silveira-450952285" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl glass-panel border border-white/10 hover:bg-white/5 text-white text-sm font-semibold"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+                    </div>
+                </div>
+
+                <!-- Stack & Arquitetura -->
+                <div id="arquitetura" class="glass-panel rounded-2xl p-8 border border-white/10 scroll-mt-28">
+                    <span class="text-xs font-mono text-cyan-400 mb-2 block">STACK & ARQUITETURA</span>
+                    <h3 class="text-2xl font-bold text-white mb-6">Ferramentas de trabalho</h3>
+                    <dl class="space-y-5 text-sm">
+                        <div><dt class="font-mono text-xs text-slate-400 mb-2">BACK-END E APIS</dt><dd class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">Python</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">Flask</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">APIs REST</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">JWT</span></dd></div>
+                        <div><dt class="font-mono text-xs text-slate-400 mb-2">DADOS</dt><dd class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">SQL</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">SQLite</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">pandas</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">Power BI</span></dd></div>
+                        <div><dt class="font-mono text-xs text-slate-400 mb-2">FRONT-END</dt><dd class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">HTML</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">CSS</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">JavaScript</span></dd></div>
+                        <div><dt class="font-mono text-xs text-slate-400 mb-2">INDÚSTRIA</dt><dd class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">CLP Siemens</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">CLP Schneider</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">Ladder</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">IHM</span></dd></div>
+                        <div><dt class="font-mono text-xs text-slate-400 mb-2">INFRA E VERSIONAMENTO</dt><dd class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">Git & GitHub</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">Fundamentos de nuvem</span><span class="px-2.5 py-1 rounded bg-white/5 font-mono text-xs">Suporte & infraestrutura</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-24">
+        <div class="max-w-4xl mx-auto px-6">
+            <span class="text-xs font-mono text-cyan-400 mb-2 block">DÚVIDAS</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-10">Perguntas frequentes</h2>
+            <div class="divide-y divide-white/10 border-y border-white/10">
+                <details class="group py-2"><summary class="flex justify-between items-center gap-4 py-4 cursor-pointer list-none font-semibold text-white">Como funciona o orçamento?<i class="fa-solid fa-chevron-down text-sm text-slate-400 group-open:rotate-180 transition-transform" aria-hidden="true"></i></summary><p class="pb-5 text-slate-300">Você descreve a necessidade pelo formulário ou WhatsApp. Eu faço as perguntas que faltarem e envio uma proposta por escrito com escopo, prazo e valor. Pedir orçamento não gera compromisso.</p></details>
+                <details class="group py-2"><summary class="flex justify-between items-center gap-4 py-4 cursor-pointer list-none font-semibold text-white">Você atende empresas de fora da Bahia?<i class="fa-solid fa-chevron-down text-sm text-slate-400 group-open:rotate-180 transition-transform" aria-hidden="true"></i></summary><p class="pb-5 text-slate-300">Sim. Sistemas, automação de processos e análise de dados são feitos de forma remota. Atendimento presencial, como suporte no local e automação em campo, depende de avaliação de deslocamento a partir de Simões Filho (BA).</p></details>
+                <details class="group py-2"><summary class="flex justify-between items-center gap-4 py-4 cursor-pointer list-none font-semibold text-white">O código-fonte fica comigo?<i class="fa-solid fa-chevron-down text-sm text-slate-400 group-open:rotate-180 transition-transform" aria-hidden="true"></i></summary><p class="pb-5 text-slate-300">Sim. Em projetos sob medida, o código-fonte e a documentação são entregues ao final, conforme combinado na proposta.</p></details>
+                <details class="group py-2"><summary class="flex justify-between items-center gap-4 py-4 cursor-pointer list-none font-semibold text-white">Quanto tempo leva um projeto?<i class="fa-solid fa-chevron-down text-sm text-slate-400 group-open:rotate-180 transition-transform" aria-hidden="true"></i></summary><p class="pb-5 text-slate-300">Depende do tamanho. Uma automação de planilha pode levar dias; um sistema interno, algumas semanas. O prazo é definido na proposta.</p></details>
+                <details class="group py-2"><summary class="flex justify-between items-center gap-4 py-4 cursor-pointer list-none font-semibold text-white">Atende pessoa física ou só empresa?<i class="fa-solid fa-chevron-down text-sm text-slate-400 group-open:rotate-180 transition-transform" aria-hidden="true"></i></summary><p class="pb-5 text-slate-300">Os dois: empresas de qualquer porte e profissionais autônomos.</p></details>
+                <details class="group py-2"><summary class="flex justify-between items-center gap-4 py-4 cursor-pointer list-none font-semibold text-white">Depois da entrega, tem suporte?<i class="fa-solid fa-chevron-down text-sm text-slate-400 group-open:rotate-180 transition-transform" aria-hidden="true"></i></summary><p class="pb-5 text-slate-300">O período de ajustes é definido na proposta. Depois dele, manutenção e evoluções podem ser contratadas à parte.</p></details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-24 bg-cardBg/40 border-t border-white/5 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-5 gap-12">
+            <div class="lg:col-span-2">
+                <span class="text-xs font-mono text-cyan-400 mb-2 block">ORÇAMENTO</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-5">Solicite um orçamento</h2>
+                <p class="text-slate-300 mb-8">Explique a necessidade com as suas palavras. Ao enviar, o WhatsApp abre com a mensagem pronta.</p>
+                <div class="space-y-3">
+                    <a href="https://wa.me/5571988730666?text=Ol%C3%A1%20Elenilton%2C%20vi%20o%20site%20da%20TechNilton%20e%20gostaria%20de%20falar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 rounded-xl glass-panel border border-white/10 hover:border-green-500/50"><i class="fa-brands fa-whatsapp text-2xl text-green-400" aria-hidden="true"></i><span><span class="block font-semibold text-white">WhatsApp</span><span class="text-sm text-slate-400">(71) 98873-0666</span></span></a>
+                    <a href="mailto:marholiver007@gmail.com" class="flex items-center gap-4 p-4 rounded-xl glass-panel border border-white/10 hover:border-cyberCyan/50"><i class="fa-solid fa-envelope text-2xl text-cyberCyan" aria-hidden="true"></i><span><span class="block font-semibold text-white">E-mail</span><span class="text-sm text-slate-400">marholiver007@gmail.com</span></span></a>
+                </div>
+            </div>
+
+            <form id="contactForm" class="lg:col-span-3 glass-panel rounded-2xl p-6 md:p-8 border border-white/10" novalidate>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label for="f-nome" class="block text-sm font-medium mb-2">Nome</label>
+                        <input id="f-nome" name="nome" autocomplete="name" required class="field" aria-describedby="e-nome">
+                        <p id="e-nome" class="err"></p>
+                    </div>
+                    <div>
+                        <label for="f-empresa" class="block text-sm font-medium mb-2">Empresa <span class="text-slate-500">(opcional)</span></label>
+                        <input id="f-empresa" name="empresa" autocomplete="organization" class="field">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="f-servico" class="block text-sm font-medium mb-2">Tipo de serviço</label>
+                        <select id="f-servico" name="servico" required class="field" aria-describedby="e-servico">
+                            <option value="">Escolha uma opção</option>
+                            <option>Desenvolvimento de sistemas</option>
+                            <option>Automação de processos</option>
+                            <option>Banco de dados e análise de dados</option>
+                            <option>Tecnologia e suporte de TI</option>
+                            <option>Automação industrial</option>
+                            <option>Ainda não sei / outro assunto</option>
+                        </select>
+                        <p id="e-servico" class="err"></p>
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="f-msg" class="block text-sm font-medium mb-2">Descreva o problema ou a necessidade</label>
+                        <textarea id="f-msg" name="mensagem" rows="5" required class="field" placeholder="Como o processo funciona hoje, o que incomoda e o que você espera resolver." aria-describedby="e-msg"></textarea>
+                        <p id="e-msg" class="err"></p>
+                    </div>
+                </div>
+
+                <!-- Campo-armadilha contra robôs: invisível para pessoas -->
+                <div class="absolute -left-[9999px] w-px h-px overflow-hidden" aria-hidden="true">
+                    <label for="f-site">Não preencha</label>
+                    <input id="f-site" name="site" tabindex="-1" autocomplete="off">
+                </div>
+
+                <label class="flex items-start gap-3 mt-5 text-sm text-slate-300">
+                    <input id="f-lgpd" type="checkbox" name="lgpd" class="mt-1 w-5 h-5 accent-electricBlue" aria-describedby="e-lgpd">
+                    <span>Concordo com o uso dos meus dados para responder a este pedido, conforme a <a href="privacidade.html" class="text-cyan-400 underline">política de privacidade</a>.</span>
+                </label>
+                <p id="e-lgpd" class="err"></p>
+
+                <button type="submit" class="mt-7 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-electricBlue to-cyberCyan text-white font-bold">
+                    <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i>
+                    Enviar pelo WhatsApp
+                </button>
+                <p id="formStatus" class="mt-4 text-sm min-h-[1.25rem]" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10 bg-darkBg text-slate-400 text-sm">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-left">
+                <span class="text-white font-extrabold tracking-tight">TECH<span class="text-gradient">NILTON</span></span>
+                <p class="text-xs mt-1">Elenilton Santos da Silveira — Todos os direitos reservados © 2026</p>
+                <p class="text-[11px] text-slate-500 mt-1">Contato oficial: marholiver007@gmail.com | (71) 98873-0666</p>
+            </div>
+            <div class="flex items-center gap-5">
+                <a href="privacidade.html" class="hover:text-white">Política de privacidade</a>
+                <a href="https://github.com/elenilton007" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hover:text-white text-lg"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/elenilton-santos-da-silveira-450952285" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hover:text-white text-lg"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante de WhatsApp -->
+    <a href="https://wa.me/5571988730666?text=Ol%C3%A1%20Elenilton%2C%20vi%20o%20site%20da%20TechNilton%20e%20gostaria%20de%20falar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-green-500 text-white flex items-center justify-center shadow-lg shadow-green-500/40 hover:scale-105 transition-transform">
+        <i class="fa-brands fa-whatsapp text-3xl" aria-hidden="true"></i>
+    </a>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
